@@ -1,0 +1,5 @@
+streamlit==1.24.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+fpdf==1.7.2
+pandas==2.0.3
